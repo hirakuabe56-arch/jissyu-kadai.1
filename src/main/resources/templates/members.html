@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>メンバー一覧</title>
+</head>
+
+<body>
+	<h1>メンバー一覧</h1>
+
+	<p><a th:href="@{/members/add}">会員の追加</a></p>
+
+	<table border="1">
+		<tr>
+			<th>ID</th>
+			<th>名前</th>
+			<th>ログインID</th>
+			<th>ログインパス</th>
+		</tr>
+		<tr th:each="member : ${members}">
+			<td>[[${member.id}]]</td>
+			<td>[[${member.name}]]</td>
+			<td>[[${member.loginId}]]</td>
+			<td>[[${member.loginPass}]]</td>
+		</tr>
+	</table>
+</body>
+
+</html>

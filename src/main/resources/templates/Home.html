@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>公開ホーム</title>
+</head>
+<body>
+  <h1>GIANTS Fan Board（β）</h1>
+
+  <p>試合日ごとの掲示板を見たり、会員なら投稿できます。</p>
+
+  <div>
+    <a th:href="@{/login}">ログイン</a>
+    |
+    <a th:href="@{/members/add}">新規登録</a>
+  </div>
+</body>
+</html>
